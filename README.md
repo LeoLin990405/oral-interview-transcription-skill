@@ -272,7 +272,7 @@ If the toolkit is useful to you, consider leaving a ⭐ — it helps others find
 
 ## 📄 License & attribution
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Zhongyue Lin. No `NOTICE` file or
+Released under the [MITNC-1.0 (`LicenseRef-MITNC-1.0`)](LICENSE). Copyright (c) 2026 Zhongyue Lin. No `NOTICE` file or
 third-party license text is included in this repository.
 
 The toolkit is a collaboration: the methodology and literature genealogy were compiled by oral
